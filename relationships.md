@@ -7,9 +7,10 @@ The simplest way of preventing inconsistent state is to have only a single sourc
 ### Brainstorming
 
 using a relationship manager under the hood;
-✔️  usage needs to be easy (as easy as using lists)
-✔️  usage needs to be safe
-✔️  usage needs to be performant (enough)
+
+* ✔️  usage needs to be easy (as easy as using lists)
+* ✔️  usage needs to be safe
+* ✔️  usage needs to be performant (enough)
 
 types of relationships:
 
