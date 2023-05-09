@@ -1,5 +1,3 @@
-# Isonclad.Relationships (⚠️ working title)
-
 **Idea:** Create a library to manage relationships between objects. If a relationship is referenced by both sides (e.g. parent references children and child references parent), the naive approach is to manage them manually - e.g. I add a reference to the parent *and* I add a reference to the child. These two operations are coupled together, yet can (by accident) be performed separately from each other. This is prone to errors and inconsistent state.
 
 The simplest way of preventing inconsistent state is to have only a single source of truth. To grant both sides access, the SSOT is external to both types: a relationship registry (kinda like a relation table in a database).
