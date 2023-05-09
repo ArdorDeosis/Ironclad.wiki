@@ -31,3 +31,4 @@ other qualities:
 
 ### Notes:
 * could I use a simplified version of my graph library? probably not...
+* 🤯 interface of a manager should be exactly one Get and one Set method, since this is what it will be used for: Properties
